@@ -17,7 +17,7 @@ Hue Lights offers the following features:
 
 ### Usage
 
-Pairing the Hue Lights Plugin with Your Hue Hub
+#### Pairing the Hue Lights Plugin with Your Hue Hub
 
 After installing the Hue Lights plugin for the first time, or if you open the Configuration dialog by going to the "Plugins" then "Hue Lights" then "Configure..." menu items in the Indigo Pro application, you'll be prompted to configure the plugin.
 
@@ -26,7 +26,7 @@ After installing the Hue Lights plugin for the first time, or if you open the Co
 3. Within 30 seconds of pressing the center button on the Hue hub, click the "Pair Now" button in the configuration window. The Hue Lights plugin will first validate the IP address to make sure it's associated with a Hue hub device, then it will pair with the hub. You can now control all the lights registered with your hub.
 4. Click "Save" to start creating devices.
 
-### Creating a Hue Bulb Device
+#### Creating a Hue Bulb Device
 
 There are 5 device types available once the Hue Lights plugin is installed. The first device is the "Hue Bulb" device. This is just what it sounds like, an Indigo device that represents one of your Philips Hue bulbs. There's also a "LightStrips" device, a "LivingColors Bloom" device, and a "LivingWhites (Experimental)" device. Use these to add Philips LED LightStrips, Philips Bloom devices, and Philips LIvingWhites devices, respectively. Other LivingColors devices should also work with the LivingColors Bloom device type. LivingWhites support is experimental for now. You can create an Indigo device for each bulb, LightStrip, LivingColors, and LivingWhites device connected to your Hue hub. The 5th device type is a "Hue Device Attribute Controller". This is a virtual dimmer which can be assigned to control any color attribute of an existing Hue Lights plugin device (as long as that device supports color). Hue Device Attribute Controllers are especially useful for quickly changing color attributes like hue or saturation, especially from Indigo Touch.
 
@@ -42,7 +42,7 @@ Use standard Indigo actions and controls to turn on and off the Hue device or to
 3. Select the existing Hue Lights device from the "Device" menu.
 4. If the Configure dialog doesn't automatically appear, click "Edit Action Settings." Each action settings dialog window has basic instructions on the meaning of each filed. Fill out the required information and click the "Save" button. Click "OK" on the trigger or action group to close it.
 
-### Creating a Hue Device Attribute Controller
+#### Creating a Hue Device Attribute Controller
 
 1. Create a new Indigo device (click "New..." in the Devices window). Select the "Hue LIghts" plugin as the device Type. Select "Hue Device Attribute Controller" as the device type.
 2. A "Configure Hue Device Attribute Controller" dialog will appear. Select the "Hue Color/Ambiance" Indigo device you want to control.
@@ -53,21 +53,21 @@ Use standard Indigo actions and controls to turn on and off the Hue device or to
 
 You can now adjust the Hue Device Attribute Controller to change the color attributes of your Hue device.
 
-### Saving a Preset
+#### Saving a Preset
 
 1. Click the Plugins menu, go to Hue Lights and select Save Preset.
 2. Follow the instructions below the fields in the Save Preset dialog that appears and click the Execute button.
 
 You can also save a preset using an action within a trigger, action group, schedule, or control page.
 
-### Recalling a Preset
+#### Recalling a Preset
 
 1. Click the Plugins menu, go to Hue Lights and select Recall Preset.
 2. Follow the instructions below the fields in the Recall Preset dialog that appears and click the Execute button.
 
 You can also recall a preset using an action within a trigger, action group, schedule, or control page.
 
-### Display a Preset's Data in the Indigo Log
+#### Display a Preset's Data in the Indigo Log
 
 This is useful if you'd like to know what device states are stored in a Hue Lights Preset before applying it to a Hue device or using it in an action.
 
